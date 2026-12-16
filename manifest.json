@@ -5,7 +5,7 @@
   "id": "recinv-alpina-donmaiz",
   "start_url": "./index.html",
   "scope": "./",
-  "display": "browser",
+  "display": "standalone",
   "orientation": "portrait",
   "background_color": "#13316F",
   "theme_color": "#13316F",
@@ -16,6 +16,24 @@
     "productivity",
     "utilities"
   ],
+  "share_target": {
+    "action": "./compartir",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "files": [
+        {
+          "name": "archivo",
+          "accept": [
+            "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "application/vnd.ms-excel",
+            "application/octet-stream",
+            ".xlsx"
+          ]
+        }
+      ]
+    }
+  },
   "icons": [
     {
       "src": "./icon-192.png",
